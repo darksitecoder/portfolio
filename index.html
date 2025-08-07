@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="Robots" content="INDEX,FOLLOW"/>
+    <meta name="theme-color" content="#000000" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1TNWT85LXV"></script>
+    <meta name="description" content="Welcome to the personal portfolio of Sumit Pal (darsitecoder) — a passionate frontend developer specializing in React, Next.js, and modern UI/UX design. Explore my projects, skills, and professional journey." />
+
+    <meta name="google-site-verification" content="E1-Hot9BmhSmrUpkL9wYTbq20_0fse7SXDVsYKYX4x8" />
+    <!-- <meta name="google-site-verification" content="+nxGUDJ4QpAZ5l9Bsjdi102tLVC21AIh5d1Nl23908vVuFHs34="> -->
+    <title>Sumit Pal | Frontend Developer & UI/UX Enthusiast | darsitecoder</title>
+    <link rel="icon" href="./favicon.jpg" />
+    <link href="https://unpkg.com/ionicons@4.2.2/dist/css/ionicons.min.css" rel="stylesheet">  
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script src="https://code.iconify.design/2/2.2.1/iconify.min.js"></script>
+
+
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <script>
+      const items = document.querySelectorAll('#timeline li');
+
+const isInViewport = el => {
+  const rect = el.getBoundingClientRect();
+  return (
+    rect.top >= 0 &&
+    rect.left >= 0 &&
+    rect.bottom <=
+      (window.innerHeight || document.documentElement.clientHeight) &&
+    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+  );
+};
+
+const run = () =>
+  items.forEach(item => {
+    if (isInViewport(item)) {
+      item.classList.add('show');
+    }
+  });
+
+// Events
+window.addEventListener('load', run);
+window.addEventListener('resize', run);
+window.addEventListener('scroll', run);
+    </script>
+  </body>
+</html>
